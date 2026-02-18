@@ -1,0 +1,19 @@
+{
+  "name": "playwright_eap",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "json5": "^2.2.3"
+  }
+}
